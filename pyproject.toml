@@ -1,0 +1,28 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "proxyzen"
+version = "0.1.0"
+description = "Official Python client for the ProxyZen proxy API: buy, renew and list IPv4/IPv6, residential and mobile proxies."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.8"
+authors = [{ name = "ProxyZen" }]
+keywords = ["proxy", "proxies", "socks5", "http proxy", "residential proxies", "mobile proxies", "ipv4", "ipv6", "api", "proxyzen"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Developers",
+    "Topic :: Internet :: Proxy Servers",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://proxyzen.net/"
+Documentation = "https://proxyzen.net/en/api"
+"Buy proxies" = "https://proxyzen.net/en/prices"
+Source = "https://github.com/ProxyZen-net/proxyzen-python"
