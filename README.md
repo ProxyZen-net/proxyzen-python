@@ -3,7 +3,7 @@
 Official, dependency-free Python client for the [ProxyZen](https://proxyzen.net/) API. Buy, renew and list private **IPv4 / IPv6** proxies and **residential / mobile** traffic from your own code, scripts or bots.
 
 - Private IPv4 and IPv6 proxies in many countries, HTTP(S) and SOCKS5 on every proxy
-- Residential (140+ countries) and mobile proxies billed per GB, traffic never expires
+- Residential (204+ countries) and mobile proxies billed per GB, traffic never expires
 - Standard library only, Python 3.8+
 
 Docs: **https://proxyzen.net/en/api** · Prices: **https://proxyzen.net/en/prices**
